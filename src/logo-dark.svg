@@ -1,0 +1,5 @@
+<svg width="200" height="60" viewBox="0 0 200 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Dark mode logo placeholder -->
+  <rect width="200" height="60" rx="8" fill="#1f1f1f" stroke="#666" stroke-width="1"/>
+  <text x="100" y="35" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#ffffff" text-anchor="middle">My App</text>
+</svg>
